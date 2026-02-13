@@ -3,10 +3,10 @@ def to_camel_case(text):
     splitted = text.split("_")
     result = []
     for word in splitted:
-        print(word)
+        #print(word)
         
         if not word[0].isupper() and word != splitted[0]:
-            result
+            result.append(word.capitalize())
         else:
             result.append(word)  
     
